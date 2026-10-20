@@ -6,7 +6,8 @@ Coursework, homework, experiments, and projects for the [DataTalksClub Machine L
 
 - [x] Homework 01 — Introduction to Machine Learning
 - [x] Homework 02 - Regression
-
+- [x] Homework 03 - Classification
+- [x] Homework 04 - Evaluation Metrics for Classification
 ## Repository Structure
 
 ```text
