@@ -8,7 +8,8 @@ Coursework, homework, experiments, and projects for the [DataTalksClub Machine L
 - [x] Homework 02 - Regression
 - [x] Homework 03 - Classification
 - [x] Homework 04 - Evaluation Metrics for Classification
-- [ ] Homework 05 - Deployment
+- [x] Homework 05 - Deployment
+- [x] Homework 06 - Decision Trees
 ## Repository Structure
 
 ```text
