@@ -10,11 +10,5 @@ Coursework, homework, experiments, and projects for the [DataTalksClub Machine L
 - [x] Homework 04 - Evaluation Metrics for Classification
 - [x] Homework 05 - Deployment
 - [x] Homework 06 - Decision Trees
-## Repository Structure
+- [x] Homework 08 - Neural Networks and Deep Learning
 
-```text
-ml-zoomcamp-2026/
-├── 01-intro-to-machine-learning/
-│   ├── car_fuel_efficiency_2026.csv
-│   └── intro-to-ml.ipynb
-└── README.md

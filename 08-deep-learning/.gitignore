@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+
+# Dataset
+data/
+data.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
