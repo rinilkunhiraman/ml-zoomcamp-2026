@@ -11,4 +11,4 @@ Coursework, homework, experiments, and projects for the [DataTalksClub Machine L
 - [x] Homework 05 - Deployment
 - [x] Homework 06 - Decision Trees
 - [x] Homework 08 - Neural Networks and Deep Learning
-
+- [x] Homework-09 - Serverless Deep Learning
